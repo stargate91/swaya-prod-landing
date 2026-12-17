@@ -1,15 +1,19 @@
-# Swaya (Windows & Linux Desktop App) - Complete Product Reference
+# Swaya (Windows, macOS & Linux Desktop App) - Complete Product Reference
 
-> Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows & Linux library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows & Linux desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
+> Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows, macOS & Linux library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows, macOS & Linux desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
 
 - Official Website: https://swaya.xyz/
-- Latest Release: v1.2.11 (2026-12-12, Windows 64-bit 461 MB / Linux AppImage 517 MB / Linux .deb 427 MB)
+- Latest Release: v1.2.12 (2026-12-17, Windows 64-bit 461 MB / macOS Apple Silicon 412 MB / macOS Intel 430 MB / Linux AppImage 517 MB / Linux .deb 427 MB)
 - Windows Installer URL: https://data.swaya.xyz/swaya-setup.exe
-- Windows Installer SHA-256: `90366A8FF512B4D172C2CE1571458ECCB34BE66B6E9B936F0C24AC6B8FBFFAEA`
+- Windows Installer SHA-256: `E743C27E7BA06AD2F7A2D2338978C62F2C9A4E8051C4448D018368AD8FF2A237`
+- macOS Apple Silicon URL (arm64 .dmg): https://data.swaya.xyz/swaya-mac-arm64.dmg
+- macOS Apple Silicon SHA-256: `6E821C9A31B1BE855F0118D24C8BDAF9E63033AE90559A188CD2A6C57C55BD6B`
+- macOS Intel URL (x64 .dmg): https://data.swaya.xyz/swaya-mac-x64.dmg
+- macOS Intel SHA-256: `65167A9438547E4851D64AFB92CB2DF5A048D2AF96166D1BC96C41BB1FF2A140`
 - Linux AppImage URL (x64): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
-- Linux AppImage SHA-256: `CA0A00D0C010BE00332E581AE7FC81823BFC24847898AFD6B4276A1332A0BED2`
+- Linux AppImage SHA-256: `F0826CEBE52D59E6B015E4A931858536309DA2D7A2BF2F2B2031A22758C81834`
 - Linux .deb URL (amd64): https://data.swaya.xyz/swaya-linux-amd64.deb
-- Linux .deb SHA-256: `1B987FEB3DB73179DE3C15354EC1D50C22990B1B6CBDDA43BB7682E06677497D`
+- Linux .deb SHA-256: `CD7B3856494866525680BFC32FF05B360A52C048B1443D7CE57298ADB244F0F6`
 - Support Contact: support@swaya.xyz
 - Community (Discord): https://discord.gg/pEFY4ZFGKy
 - Community (Reddit): https://www.reddit.com/r/SwayaMedia/
@@ -17,12 +21,12 @@
 
 ## Who Swaya Is For & Who It Is NOT For
 ### Who Swaya Is For
-- Windows 10 / 11 (64-bit) and Linux (64-bit AppImage & .deb) desktop users who keep local adult video collections and photo galleries on their PC and want a native app instead of a browser server.
+- Windows 10 / 11 (64-bit), macOS (Apple Silicon & Intel), and Linux (64-bit AppImage & .deb) desktop users who keep local adult video collections and photo galleries on their computer and want a native app instead of a browser server.
 - Users looking for automatic scene matching, batch folder organization with 1-click undo, performer filmographies/aliases, Finish (O-Count) tracking, and instant F10 panic hide / 'B' blur discretion.
 - Users who want a URL importer for Reddit, RedGIFs, Coomer, Bunkr, and 25+ supported sites with duplicate detection.
 
 ### Who Swaya Is NOT For
-- **macOS / mobile-only users**: Swaya is a native 64-bit Windows and Linux desktop application, with no macOS or iOS client and no standalone mobile library client.
+- **iOS / mobile-only users**: Swaya is a native 64-bit Windows, macOS, and Linux desktop application (with an Android LAN companion app), with no iOS client and no standalone mobile library client.
 - **Freeware / open-source seekers**: Swaya is proprietary paid software (no free tier; requires an active Patreon membership starting at €8/month or a one-time €97 Founding Lifetime Pass).
 - **Users under 18**: You must be at least 18 years old (or the age of majority in your jurisdiction) to purchase or use Swaya.
 - **Cloud-streaming-only / mobile-sync users**: Local videos, photo galleries, favorites, and viewing/finish history stay on your own PC and are not uploaded to cloud storage.
@@ -65,27 +69,27 @@ Swap favorite stars and stats via private Friend Code, or leave it switched off 
 ## Swaya vs. Stash: A Native Desktop App Instead of Browser Tools
 Full page: https://swaya.xyz/stash-alternative/
 
-| Feature | Swaya (Windows & Linux) | Stash / Self-Hosted Browser Tools |
+| Feature | Swaya (Windows, macOS & Linux) | Stash / Self-Hosted Browser Tools |
 | --- | --- | --- |
-| Setup | Native Windows (.exe) installer or Linux AppImage / .deb — open and start right away | Requires setting up a local server or browser localhost |
+| Setup | Native Windows (.exe), macOS (.dmg for Apple Silicon & Intel), or Linux (.AppImage / .deb) — open and start right away | Requires setting up a local server or browser localhost |
 | Video Playback | Smooth built-in player for any video + floating mini-player (PiP) | Limited by browser playback; some files won't play smoothly |
 | Catalog & Covers | Ready-to-use catalog (studios, OnlyFans, JAV, PMVs) | Often requires manual plugins and extra setup |
 | File Tidying | Batch rename & folder sorting with 1-click undo | Depends on add-ons or manual scripts |
 | Quick Privacy | F10 instant hide screen & mute + 'B' quick blur | Runs in a regular browser window |
 | Photo Galleries | Built-in photo galleries + album link importer & duplicate check | Built-in web gallery support (external tools needed to download albums) |
 
-### Choose Swaya if you want a native Windows or Linux desktop app
-- You want a native Windows (.exe) installer or Linux AppImage / .deb that opens and plays any video (MP4, MKV, 4K HEVC) right away with a floating PiP mini-player, zero localhost server or port setup.
+### Choose Swaya if you want a native Windows, macOS, or Linux desktop app
+- You want a native Windows (.exe), macOS (.dmg), or Linux (.AppImage / .deb) app that opens and plays any video (MP4, MKV, 4K HEVC) right away with a floating PiP mini-player, zero localhost server or port setup.
 - You want ready-to-use scene matching, star filmographies, and 1-click undo folder sorting out of the box without configuring Stash-box endpoints, community scrapers, or scripts.
 - You value instant desktop privacy (F10 panic mute & decoy screen, B quick blur, PIN lock) and a built-in link importer for Reddit, RedGIFs, Coomer, Bunkr, and 25+ sites.
 
 ### Choose Stash if you need a self-hosted cross-platform server
-- You run your media library on macOS, Docker, Unraid, or a headless NAS server and want to stream it across multiple devices in a web browser.
+- You run your media library on Docker, Unraid, or a headless NAS server and want to stream it across multiple devices in a web browser.
 - You prefer a free, open-source self-hosted project and enjoy customizing GraphQL plugins, community scrapers, and manual tagging workflows.
 - You do not need a native desktop video player, 1-key desktop camouflage, or a built-in multi-site gallery downloader.
 
 ### 1. Zero Localhost Server vs. Browser Tab Management
-Stash runs as a local background web server accessed through your regular browser on localhost. Swaya is a dedicated Windows 10/11 and Linux desktop application: install it in seconds, keep your adult collection separate from your daily web browser, and launch straight into a fast native interface.
+Stash runs as a local background web server accessed through your regular browser on localhost. Swaya is a dedicated Windows 10/11, macOS, and Linux desktop application: install it in seconds, keep your adult collection separate from your daily web browser, and launch straight into a fast native interface.
 
 ### 2. Built-In Catalog & 1-Click Undo vs. Manual Scrapers
 Instead of hunting for scraper plugins and configuring external metadata boxes, Swaya includes a ready-to-use catalog covering mainstream studios, OnlyFans, JAV, and PMVs. Drop in a messy folder to preview clean matches, organize files in one click, and roll back any batch anytime with 1-click undo.
@@ -94,13 +98,13 @@ Instead of hunting for scraper plugins and configuring external metadata boxes, 
 Browser video players often struggle with MKV containers, high-bitrate 4K HEVC, or audio codecs. Swaya pairs a smooth built-in desktop player and floating mini-player with an all-media link grabber (Reddit, RedGIFs, Coomer, Bunkr & 25+ sites), Finish (O-Count) tracking, and OS-level F10 panic hide.
 
 ## Pricing, Licensing & Refund Policy
-Swaya is a paid desktop application for Windows and Linux billed via Patreon (Discreet Patreon charge on your bank statement (never the app name); Cancel anytime on Patreon in 1 click, no lock-in; Active Windows & Linux updates & direct Discord support).
+Swaya is a paid desktop application for Windows, macOS, and Linux billed via Patreon (Discreet Patreon charge on your bank statement (never the app name); Cancel anytime on Patreon in 1 click, no lock-in; Active Windows, macOS & Linux updates & direct Discord support).
 
 - **Member (€8 / month, Full Access)**:
-  - Full unrestricted access to the Swaya desktop app (Windows & Linux)
+  - Full unrestricted access to the Swaya desktop app (Windows, macOS & Linux)
   - All future updates & improvements included
   - Discord Member access & community support
-  - Use on up to 3 of your own Windows or Linux PCs
+  - Use on up to 3 of your own Windows, macOS, or Linux computers
 - **VIP (€15 / month, Supporter Edition)**:
   - Everything in Member
   - Early pre-test builds before public launch
@@ -121,17 +125,19 @@ Swaya is a paid desktop application for Windows and Linux billed via Patreon (Di
 ### Billing & Refund Policy (Terms Section 3)
 Full Terms: https://swaya.xyz/terms/
 - All memberships and Founding Lifetime Pass purchases are billed through Patreon under Patreon's checkout terms. Founding Lifetime Pass license keys are delivered via Patreon DM shortly after purchase (usually promptly, within a few hours at most).
-- Because Swaya is digital software granting immediate access to downloadable software, catalog data, or a unique license key, payments are generally non-refundable once your license or account has been activated or used (including for change of mind, forgotten subscription renewals, or PCs below the published system requirements). Exceptions apply within 7 days of purchase only if: (1) a Founding Lifetime Pass key has never been activated on any device, (2) you experience a reproducible, verified technical issue preventing Swaya from running on a PC meeting published Windows 10/11 or 64-bit Linux requirements that our support team (support@swaya.xyz or Discord) is unable to resolve, or (3) a verified duplicate billing error occurs or mandatory local law requires a refund.
+- Because Swaya is digital software granting immediate access to downloadable software, catalog data, or a unique license key, payments are generally non-refundable once your license or account has been activated or used (including for change of mind, forgotten subscription renewals, or computers below the published system requirements). Exceptions apply within 7 days of purchase only if: (1) a Founding Lifetime Pass key has never been activated on any device, (2) you experience a reproducible, verified technical issue preventing Swaya from running on a computer meeting published Windows 10/11, macOS, or 64-bit Linux requirements that our support team (support@swaya.xyz or Discord) is unable to resolve, or (3) a verified duplicate billing error occurs or mandatory local law requires a refund.
 - Patreon memberships renew automatically until you cancel them in your Patreon settings prior to the next billing date. Initiating a chargeback or receiving a refund immediately and permanently revokes your Swaya license, active devices, and community access.
 
-## System Requirements (Windows 10/11 & Linux 64-bit)
-- **Minimum**: Windows 10 / 11 · Linux (64-bit), 64-bit dual-core CPU, 4 GB RAM, 20 GB free disk space, DirectX 11, OpenGL, or Vulkan compatible GPU.
-- **Recommended**: Windows 10 / 11 · Linux (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
+## System Requirements (Windows 10/11, macOS & Linux 64-bit)
+- **Minimum**: Windows 10 / 11 · macOS (Apple Silicon / Intel) · Linux (64-bit), 64-bit dual-core CPU, 4 GB RAM, 20 GB free disk space, DirectX 11, Metal, OpenGL, or Vulkan compatible GPU.
+- **Recommended**: Windows 10 / 11 · macOS (Apple Silicon / Intel) · Linux (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
 
 ## Installer Security & Privacy Verification
-- **Windows Installer**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.11, 461 MB / 482957091 bytes) — https://data.swaya.xyz/swaya-setup.exe — SHA-256: `90366A8FF512B4D172C2CE1571458ECCB34BE66B6E9B936F0C24AC6B8FBFFAEA`
-- **Linux AppImage**: `swaya-linux-x86_64.AppImage` (x64 portable desktop bundle, v1.2.11, 517 MB / 542289388 bytes) — https://data.swaya.xyz/swaya-linux-x86_64.AppImage — SHA-256: `CA0A00D0C010BE00332E581AE7FC81823BFC24847898AFD6B4276A1332A0BED2`
-- **Linux .deb Package**: `swaya-linux-amd64.deb` (Debian / Ubuntu amd64 package, v1.2.11, 427 MB / 447533152 bytes) — https://data.swaya.xyz/swaya-linux-amd64.deb — SHA-256: `1B987FEB3DB73179DE3C15354EC1D50C22990B1B6CBDDA43BB7682E06677497D`
+- **Windows Installer**: `swaya-setup.exe` (NSIS Windows 64-bit installer, v1.2.12, 461 MB / 483212956 bytes) — https://data.swaya.xyz/swaya-setup.exe — SHA-256: `E743C27E7BA06AD2F7A2D2338978C62F2C9A4E8051C4448D018368AD8FF2A237`
+- **macOS Apple Silicon**: `swaya-mac-arm64.dmg` (macOS arm64 disk image, v1.2.12, 412 MB / 432240258 bytes) — https://data.swaya.xyz/swaya-mac-arm64.dmg — SHA-256: `6E821C9A31B1BE855F0118D24C8BDAF9E63033AE90559A188CD2A6C57C55BD6B`
+- **macOS Intel**: `swaya-mac-x64.dmg` (macOS x64 disk image, v1.2.12, 430 MB / 450866460 bytes) — https://data.swaya.xyz/swaya-mac-x64.dmg — SHA-256: `65167A9438547E4851D64AFB92CB2DF5A048D2AF96166D1BC96C41BB1FF2A140`
+- **Linux AppImage**: `swaya-linux-x86_64.AppImage` (x64 portable desktop bundle, v1.2.12, 517 MB / 542580017 bytes) — https://data.swaya.xyz/swaya-linux-x86_64.AppImage — SHA-256: `F0826CEBE52D59E6B015E4A931858536309DA2D7A2BF2F2B2031A22758C81834`
+- **Linux .deb Package**: `swaya-linux-amd64.deb` (Debian / Ubuntu amd64 package, v1.2.12, 427 MB / 447736276 bytes) — https://data.swaya.xyz/swaya-linux-amd64.deb — SHA-256: `CD7B3856494866525680BFC32FF05B360A52C048B1443D7CE57298ADB244F0F6`
 - **Local-First Architecture**: Local video files, photo galleries, favorite lists, finish history, and personal stats stay directly on the user's PC drive and are never uploaded or sold.
 - **When Outbound Requests Occur**: Only for license key/Patreon activation, app updates, streaming scene trailers, fetching online catalog cover images, or using the optional invite-only Friends feature.
 - **Website Tracking**: `swaya.xyz` is a static website with zero analytics trackers and zero advertising cookies; only `localStorage` (`swaya_web_locale`) is used if a user selects a language.
@@ -153,11 +159,11 @@ Full Terms: https://swaya.xyz/terms/
 
 ## Frequently Asked Questions
 - **Do I need an internet connection to use Swaya?**
-  Your videos, photo galleries, favorite lists, finish history, and personal stats all stay private on your Windows or Linux PC and work offline. You only need internet to activate your license, get updates, stream trailers, load online cover images, or use the Friends feature.
+  Your videos, photo galleries, favorite lists, finish history, and personal stats all stay private on your Windows, macOS, or Linux computer and work offline. You only need internet to activate your license, get updates, stream trailers, load online cover images, or use the Friends feature.
 - **How is Swaya different from browser tools like Stash?**
-  Swaya is a real Windows & Linux desktop app: just install or run it, with no local server setup or browser window needed. It comes with a ready-to-use catalog, automatic scene matching with 1-click undo, a floating mini-player (PiP), photo galleries, instant F10 hide mode, and much more.
+  Swaya is a real Windows, macOS & Linux desktop app: just install or run it, with no local server setup or browser window needed. It comes with a ready-to-use catalog, automatic scene matching with 1-click undo, a floating mini-player (PiP), photo galleries, instant F10 hide mode, and much more.
 - **How do Patreon membership and the Founding Lifetime Pass work?**
-  Swaya is a paid desktop app for Windows and Linux. Joining on Patreon (Member €8/mo, VIP €15/mo, or Executive €25/mo) unlocks full access, updates, and up to 3 PCs. The Founding Lifetime Pass (€97 once, limited to 50) gives you lifetime access and updates on up to 3 PCs, with your license key sent via Patreon DM shortly after purchase (usually right away, within a few hours at most).
+  Swaya is a paid desktop app for Windows, macOS, and Linux. Joining on Patreon (Member €8/mo, VIP €15/mo, or Executive €25/mo) unlocks full access, updates, and up to 3 computers. The Founding Lifetime Pass (€97 once, limited to 50) gives you lifetime access and updates on up to 3 computers, with your license key sent via Patreon DM shortly after purchase (usually right away, within a few hours at most).
 - **How do the F10 hide mode and 'B' blur work?**
   Pressing F10 instantly mutes sound and switches to a clean decoy screen. Pressing 'B' adds a soft blur while you browse.
 - **Which video and photo file formats and codecs does Swaya support?**
@@ -170,12 +176,12 @@ Full Terms: https://swaya.xyz/terms/
   Swaya covers mainstream adult studios, independent/OnlyFans creators, JAV releases (by code or performer), and PMVs. Each star profile connects aliases, co-stars, studio appearances, and full filmographies. You can also add custom tags, covers, and notes to any personal or unmatched clip.
 - **How do PIN lock, auto-camouflage, and the optional Friends mode protect my privacy?**
   Alongside the F10 instant mute & decoy screen and the B quick blur key, you can lock Swaya with a 4–6 digit PIN and enable automatic camouflage when you step away from your desk. Friends mode is turned off by default, has no public directory, works only via private Friend Code, and never uploads your local videos or watch history.
-- **Will Swaya run smoothly on my Windows or Linux PC?**
-  Yes, if you have 64-bit Windows 10/11 or a 64-bit Linux distribution (available as portable AppImage or Ubuntu/Debian .deb package), a dual-core processor, 4 GB RAM, and 20 GB free disk space. For large libraries and 4K HEVC playback, a modern quad-core CPU, 8 GB+ RAM, and an SSD are recommended. Currently Swaya supports Windows and Linux desktop (no macOS or iOS client).
+- **Will Swaya run smoothly on my Windows, macOS, or Linux computer?**
+  Yes, if you have 64-bit Windows 10/11, macOS (Apple Silicon or Intel), or a 64-bit Linux distribution (portable AppImage or Ubuntu/Debian .deb package), a dual-core processor, 4 GB RAM, and 20 GB free disk space. For large libraries and 4K HEVC playback, a modern multi-core CPU (or Apple Silicon), 8 GB+ RAM, and an SSD are recommended.
 - **How many PCs can I use with one license, and can I move it to a new computer?**
-  Every Patreon plan (Member, VIP, Executive) and the Founding Lifetime Pass lets you activate Swaya on up to 3 of your own Windows or Linux PCs at the same time, and you can manage or transfer activations if you upgrade your hardware.
+  Every Patreon plan (Member, VIP, Executive) and the Founding Lifetime Pass lets you activate Swaya on up to 3 of your own Windows, macOS, or Linux computers at the same time, and you can manage or transfer activations if you upgrade your hardware.
 - **How discreet is Patreon billing, and how do updates or cancellations work?**
-  All charges are processed by Patreon, so your bank statement only shows Patreon, never the app name or adult keywords. Monthly plans can be canceled anytime on Patreon in 1 click with no lock-in, and new updates are delivered automatically on Windows and Linux AppImage (or via one-click .deb download on Debian/Ubuntu).
+  All charges are processed by Patreon, so your bank statement only shows Patreon, never the app name or adult keywords. Monthly plans can be canceled anytime on Patreon in 1 click with no lock-in, and new updates are delivered automatically on Windows, macOS, and Linux AppImage (or via one-click .deb download on Debian/Ubuntu).
 
 ## Localized Editions (12 Languages)
 - English (`en`): https://swaya.xyz/

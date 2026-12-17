@@ -1,8 +1,8 @@
 # Swaya
 
-> Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows & Linux library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows & Linux desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
+> Ditch messy folders. Swaya turns your porn videos and photo galleries into a fast, private Windows, macOS & Linux library with built-in player and instant F10 hide. Organize local videos, photo galleries, and favorite stars in a fast Windows, macOS & Linux desktop app with built-in HD/4K player, 1-click undo sorting, and instant F10 panic hide.
 
-Swaya is a native 64-bit desktop application for Windows 10/11 and Linux (AppImage and .deb) built by Swaya Media. Your videos, photo galleries, favorite lists, finish history, and personal stats stay private on your own PC and work offline. Internet access is used for license activation, updates, streaming scene trailers, loading online catalog covers, and the optional Friends feature.
+Swaya is a native 64-bit desktop application for Windows 10/11, macOS (Apple Silicon and Intel .dmg), and Linux (AppImage and .deb) built by Swaya Media. Your videos, photo galleries, favorite lists, finish history, and personal stats stay private on your own computer and work offline. Internet access is used for license activation, updates, streaming scene trailers, loading online catalog covers, and the optional Friends feature.
 
 - Full Documentation & Comparison Reference: https://swaya.xyz/llms-full.txt
 
@@ -14,25 +14,25 @@ Swaya is a native 64-bit desktop application for Windows 10/11 and Linux (AppIma
 - **Private Friends Mode**: Swap favorite stars and stats via private Friend Code, or leave it switched off completely. No public profiles, user search, or directory, even when enabled; Invite-only with your personal Friend Code; You choose what to share (favorite stars, stats); Your videos and history never leave your PC.
 
 ## Fit & Compatibility Summary
-- **Built for**: Windows 10 / 11 (64-bit) and Linux (x64 AppImage / .deb) desktop users organizing local adult videos and photo galleries with native playback, automatic scene matching, and instant F10 panic hide.
-- **Not built for**: macOS, iOS, standalone Android library client, headless Docker/NAS browser streaming, freeware seekers (paid Patreon or Founding Lifetime Pass only), or users under 18.
+- **Built for**: Windows 10 / 11 (64-bit), macOS (Apple Silicon & Intel), and Linux (x64 AppImage / .deb) desktop users organizing local adult videos and photo galleries with native playback, automatic scene matching, and instant F10 panic hide.
+- **Not built for**: iOS, standalone mobile library client, headless Docker/NAS browser streaming, freeware seekers (paid Patreon or Founding Lifetime Pass only), or users under 18.
 
 ## Pricing & Licensing
 Swaya is a paid desktop application billed discreetly via Patreon (Discreet Patreon charge on your bank statement (never the app name); Cancel anytime on Patreon in 1 click, no lock-in):
-- **Member (€8 / month)**: Everything required to turn cluttered folders into a fast, private media library. (Full unrestricted access to the Swaya desktop app (Windows & Linux); All future updates & improvements included; Discord Member access & community support; Use on up to 3 of your own Windows or Linux PCs)
+- **Member (€8 / month)**: Everything required to turn cluttered folders into a fast, private media library. (Full unrestricted access to the Swaya desktop app (Windows, macOS & Linux); All future updates & improvements included; Discord Member access & community support; Use on up to 3 of your own Windows, macOS, or Linux computers)
 - **VIP (€15 / month)**: Help steer where Swaya goes next and try new releases before anyone else. (Everything in Member; Early pre-test builds before public launch; Propose new color themes & stealth decoy screens; Sneak peeks inside private VIP Discord lounge; Optional supporter credit inside the About page)
 - **Executive (€25 / month)**: For supporters who want their own custom look built in and first priority on ideas. (Everything in VIP; Direct line to the developer, so your ideas get reviewed first; Your own custom color palette built straight into the app; Featured supporter credit (opt-in) & Executive VIP role; Priority influence on upcoming workflow features)
 - **SWAYA Lifetime Pass (€97 one-time payment, FOUNDING EDITION · ONLY 50 SPOTS)**: Hate seeing monthly subscriptions on your statement? Pay once and own Swaya forever on up to 3 PCs with all future updates included. Personal license key sent fast via Patreon DM (usually right away, at most a few hours).
 
-## System Requirements (Windows 10/11 & Linux 64-bit)
-- **Minimum**: Windows 10 / 11 · Linux (64-bit), 64-bit dual-core CPU, 4 GB RAM, 20 GB free disk space, DirectX 11, OpenGL, or Vulkan compatible GPU.
-- **Recommended**: Windows 10 / 11 · Linux (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
+## System Requirements (Windows 10/11, macOS & Linux 64-bit)
+- **Minimum**: Windows 10 / 11 · macOS (Apple Silicon / Intel) · Linux (64-bit), 64-bit dual-core CPU, 4 GB RAM, 20 GB free disk space, DirectX 11, Metal, OpenGL, or Vulkan compatible GPU.
+- **Recommended**: Windows 10 / 11 · macOS (Apple Silicon / Intel) · Linux (64-bit), Modern quad-core CPU, 8 GB+ RAM, 25+ GB free space (SSD recommended), Dedicated GPU with hardware video decoding.
 
 ## Official Links & Languages
 - Website: https://swaya.xyz/
 - Full LLM Reference: https://swaya.xyz/llms-full.txt
 - Stash Alternative Comparison: https://swaya.xyz/stash-alternative/
-- Release Changelog (v1.2.11): https://swaya.xyz/changelog/
+- Release Changelog (v1.2.12): https://swaya.xyz/changelog/
 - Changelog RSS Feed: https://swaya.xyz/rss.xml
 - FAQ & Compatibility Guide: https://swaya.xyz/faq/
 - Privacy Policy: https://swaya.xyz/privacy/
@@ -40,7 +40,9 @@ Swaya is a paid desktop application billed discreetly via Patreon (Discreet Patr
 - Support Email: support@swaya.xyz
 - Discord Community: https://discord.gg/pEFY4ZFGKy
 - Reddit Community: https://www.reddit.com/r/SwayaMedia/
-- Windows Installer (v1.2.11, 461 MB, SHA-256 `90366A8FF512B4D172C2CE1571458ECCB34BE66B6E9B936F0C24AC6B8FBFFAEA`): https://data.swaya.xyz/swaya-setup.exe
-- Linux AppImage (x64, v1.2.11, 517 MB, SHA-256 `CA0A00D0C010BE00332E581AE7FC81823BFC24847898AFD6B4276A1332A0BED2`): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
-- Linux .deb Package (amd64, v1.2.11, 427 MB, SHA-256 `1B987FEB3DB73179DE3C15354EC1D50C22990B1B6CBDDA43BB7682E06677497D`): https://data.swaya.xyz/swaya-linux-amd64.deb
+- Windows Installer (v1.2.12, 461 MB, SHA-256 `E743C27E7BA06AD2F7A2D2338978C62F2C9A4E8051C4448D018368AD8FF2A237`): https://data.swaya.xyz/swaya-setup.exe
+- macOS Apple Silicon (arm64 .dmg, v1.2.12, 412 MB, SHA-256 `6E821C9A31B1BE855F0118D24C8BDAF9E63033AE90559A188CD2A6C57C55BD6B`): https://data.swaya.xyz/swaya-mac-arm64.dmg
+- macOS Intel (x64 .dmg, v1.2.12, 430 MB, SHA-256 `65167A9438547E4851D64AFB92CB2DF5A048D2AF96166D1BC96C41BB1FF2A140`): https://data.swaya.xyz/swaya-mac-x64.dmg
+- Linux AppImage (x64, v1.2.12, 517 MB, SHA-256 `F0826CEBE52D59E6B015E4A931858536309DA2D7A2BF2F2B2031A22758C81834`): https://data.swaya.xyz/swaya-linux-x86_64.AppImage
+- Linux .deb Package (amd64, v1.2.12, 427 MB, SHA-256 `CD7B3856494866525680BFC32FF05B360A52C048B1443D7CE57298ADB244F0F6`): https://data.swaya.xyz/swaya-linux-amd64.deb
 - Supported Languages: English (`https://swaya.xyz/`), Hungarian (`https://swaya.xyz/hu/`), German (`https://swaya.xyz/de/`), French (`https://swaya.xyz/fr/`), Spanish (`https://swaya.xyz/es/`), Italian (`https://swaya.xyz/it/`), Chinese (`https://swaya.xyz/zh/`), Korean (`https://swaya.xyz/ko/`), Russian (`https://swaya.xyz/ru/`), Japanese (`https://swaya.xyz/ja/`), Portuguese (`https://swaya.xyz/pt/`), Polish (`https://swaya.xyz/pl/`).

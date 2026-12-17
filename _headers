@@ -6,7 +6,7 @@
   Cross-Origin-Opener-Policy: same-origin
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-JFMn3oHgAe9D9aNIXCgZwNnBEyb6wvJxc48TlBBAmVs='; style-src 'self'; img-src 'self' data: https:; media-src 'self' https://data.swaya.xyz; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-1LyIe5dycB1g3mmyAXWxe/DM+rhxKSUS16i/FSrLito='; style-src 'self'; img-src 'self' data: https:; media-src 'self' https://data.swaya.xyz; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests
 
 /404.html
   X-Robots-Tag: noindex, follow

@@ -3,12 +3,22 @@
   <channel>
     <title>Swaya Changelog &amp; Releases</title>
     <link>https://swaya.xyz/changelog/</link>
-    <description>Full release history and update notes for Swaya on Windows 10/11 &amp; Linux (v1.1.0 to v1.2.11): media organizer, link importer, and player updates.</description>
+    <description>Full release history and update notes for Swaya on Windows 10/11, macOS &amp; Linux (v1.1.0 to v1.2.12): media organizer, link importer, and player updates.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://swaya.xyz/rss.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Swaya v1.2.11 (Latest)</title>
+      <title>Swaya v1.2.12 (Latest)</title>
+      <link>https://swaya.xyz/changelog/#v1.2.12</link>
+      <guid isPermaLink="false">swaya-release-1.2.12</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>• Introduced full macOS desktop support for Apple Silicon (arm64) and Intel (x64) with bundled MoltenVK mpv.app, Jackett ICU fix, WebPlayer default with canvas finish snapshots on macOS/Wayland, Discovery streaming/play button fixes, player_engine persistence, and cross-platform macOS/Linux in-app updating
+• Expanded online trailers with 30+ new studio resolvers (including Corbin Fisher, EnjoyX, PurgatoryX, VRSpy, Ricky&apos;s Room, Got Filled, LucidFlix, PKF Studios, Peter&apos;s Kingdom, Swallow Bay, Teenikini, and ElevatedX/Adult Empire VOD helpers), stream probing, automatic startup repair of corrupted trailer caches, and hardened redirect/mirror guards
+• Added timed/tester licensing support with a full-width lifetime license key input layout, Unicode settings search, and desktop UX, accessibility, and navigation refinements
+• Tightened fail-fast diagnostics and eliminated swallowed errors across backend services, Electron main/renderer, the Android companion app, and Linux/macOS build &amp; release automation</description>
+    </item>
+    <item>
+      <title>Swaya v1.2.11 (Update &amp; Restart Hotfix)</title>
       <link>https://swaya.xyz/changelog/#v1.2.11</link>
       <guid isPermaLink="false">swaya-release-1.2.11</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
